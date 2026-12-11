@@ -1,0 +1,12 @@
+C:\Users\Brayd\source\repos\Assignment5\Assignment5\bin\Debug\Personnel.mdf
+C:\Users\Brayd\source\repos\Assignment5\Assignment5\bin\Debug\Personnel_log.ldf
+C:\Users\Brayd\source\repos\Assignment5\Assignment5\bin\Debug\Assignment5.exe.config
+C:\Users\Brayd\source\repos\Assignment5\Assignment5\bin\Debug\Assignment5.exe
+C:\Users\Brayd\source\repos\Assignment5\Assignment5\bin\Debug\Assignment5.pdb
+C:\Users\Brayd\source\repos\Assignment5\Assignment5\obj\Debug\Assignment5.csproj.AssemblyReference.cache
+C:\Users\Brayd\source\repos\Assignment5\Assignment5\obj\Debug\Assignment5.Form1.resources
+C:\Users\Brayd\source\repos\Assignment5\Assignment5\obj\Debug\Assignment5.Properties.Resources.resources
+C:\Users\Brayd\source\repos\Assignment5\Assignment5\obj\Debug\Assignment5.csproj.GenerateResource.cache
+C:\Users\Brayd\source\repos\Assignment5\Assignment5\obj\Debug\Assignment5.csproj.CoreCompileInputs.cache
+C:\Users\Brayd\source\repos\Assignment5\Assignment5\obj\Debug\Assignment5.exe
+C:\Users\Brayd\source\repos\Assignment5\Assignment5\obj\Debug\Assignment5.pdb
